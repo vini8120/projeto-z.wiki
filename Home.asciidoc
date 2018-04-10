@@ -1,0 +1,44 @@
+Welcome to the projeto-z wiki!
+public class Projeto {
+
+
+		public static void main(String[] args){
+
+			char[][] letras = new char[9][9];
+
+
+			letras[0][0] = 'A';
+			letras[0][1] = 'B';
+			letras[0][2] = 'C';
+			letras[0][3] = 'D';
+			letras[0][4] = 'E';
+			letras[0][5] = 'F';
+			letras[0][6] = 'G';
+			letras[0][7] = 'H';
+			letras[0][8] = 'I';
+			letras[1][7] = 'J';
+			letras[2][6] = 'K';
+			letras[3][5] = 'L';
+			letras[4][4] = 'M';
+			letras[5][3] = 'N';
+			letras[6][2] = 'O';
+			letras[7][1] = 'P';
+			letras[8][0] = 'Q';
+			letras[8][1] = 'R';
+			letras[8][2] = 'S';
+			letras[8][3] = 'T';
+			letras[8][4] = 'U';
+			letras[8][5] = 'V';
+			letras[8][6] = 'W';
+			letras[8][7] = 'X';
+			letras[8][8] = 'Y';
+
+			for (char l = 0; l < 9; l++) {
+				for (char c = 0; c < 9; c++) {
+					System.out.print(letras[l][c] + " ");
+				}
+				System.out.println("");
+			}
+		}
+
+	}
